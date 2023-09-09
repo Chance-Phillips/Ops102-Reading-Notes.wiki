@@ -1,4 +1,3 @@
-1.
 BIOS is the absolute base of all computers. It is important to have a solid understanding of this program because, without it, there would be nothing else to study. Without BIOS(or UEFI) a machine can't load an operating system. Meaning that the computer isn't much more than a box if individual electrical components.
 1.  What is the BIOS?
     * BIOS stands for Basic Input Output System. This part of a computer is responsible for launching the OS when the machine is powered on. It basically tells the hardware to start it's job and then turns over functional control to the OS.
