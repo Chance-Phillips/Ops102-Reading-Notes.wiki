@@ -15,7 +15,7 @@ The idea of how to build a PC equates to this course because if we're meant to h
     > The power supply is just that. It powers the hardware. So the more hardware you install the larger power supply you'll need. And you have to make sure that the supply you choose has enough connections to power everything you plan to install.
     > Your cooling system is how you want to send the heat produced by your CPU, GPU, and other hardware out and away from the sensitive components.
 
-##Thing I want to know more about
+## Things I want to know more about
     * I'd like a deeper understanding of the cores of a processor
     * How are applications/games being made that are more demanding than the top tier GPU's can handle? 
     * Is there a reason for the different CPU styles? Or is it just corporate doing so that a competitors processor can't be used in place of theirs?
