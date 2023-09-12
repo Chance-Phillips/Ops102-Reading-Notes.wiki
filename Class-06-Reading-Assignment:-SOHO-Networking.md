@@ -4,7 +4,7 @@ This topic is important to the idea of setting up a SOHO network because at the 
     * The Linksys WRT54gl router is still being sold today (per Linksys' website) even though it was released in 2005
 
 1. Given its age, why do people continue to buy the Linksys WRT54GL?
-    *Partly because it just works. Customers report having no issues even years later. Other key selling features, according to arsTECHNICA, are brand recognition and its support of open-source firmware to unlock more advanced capabilities.
+    * Partly because it just works. Customers report having no issues even years later. Other key selling features, according to arsTECHNICA, are brand recognition and its support of open-source firmware to unlock more advanced capabilities.
 
 1. What does the “WRT54GL” stand for in the name?
     * W=Wireless RT=RouTer 54=54 Mbps G=802.11G L=Linux
