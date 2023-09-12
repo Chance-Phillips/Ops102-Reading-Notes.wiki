@@ -19,10 +19,10 @@ This topic is important to the idea of setting up a SOHO network because at the 
     * Bill Gates at the COMDEX Computer Industry Conference
 
 1. What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
-    *Protests from customers due to the fact that it became very difficult to flash with open-source firmware like its predecessor
+    * Protests from customers due to the fact that it became very difficult to flash with open-source firmware like its predecessor
 
 1. Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
-    *Because the wording of the applicable FCC rules only applies to 5GHz routers. Meaning that the WRT54GL, being only a 2.4GHz router, it escapes these regulations.
+    * Because the wording of the applicable FCC rules only applies to 5GHz routers. Meaning that the WRT54GL, being only a 2.4GHz router, it escapes these regulations.
 
 1. Does the WRT54GL model still get updates from Linksys?
     * Yes
