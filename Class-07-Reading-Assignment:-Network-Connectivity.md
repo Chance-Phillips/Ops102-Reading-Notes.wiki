@@ -1,7 +1,6 @@
 As cybersecurity professionals, an intimate familiarity with network functions will be required. The subjects in this assignment, SSH Protocol and RDP, are both vital parts when it comes to developing this familiarity. SSH, save a few legacy programs, will be the main security protocol used by networks we will be working with. RDP will be one of the most used tools for a cybersecurity engineer/analyst and similar titles.
 
 > SSH Protocol
-
 1. What is the Secure Shell (SSH) Protocol?
     * The Secure Shell Protocol is a way for one computer to remotely login to another securely using different types and methods of encryptions.
 1. What are the typical uses of the SSH protocol?
