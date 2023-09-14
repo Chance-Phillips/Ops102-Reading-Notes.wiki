@@ -1,4 +1,4 @@
-
+CLIs will be a core aspect of our work in cybersecurity, so having an in depth knowledge of them and how to work them will be vital in future roles in the industry. It also provides a higher level of understanding of the path of information of a system. Also, this is the part of the work that we all think of when we envision pen testing/hakcing. So on top of being practical, its just cool.
 1. What is the Command Prompt?
     * Command prompt is an application that is able to execute commands that are written in text at the base level because of its direct connection to the OS.
 
@@ -6,7 +6,13 @@
     * It depends on your underlying operating system. Most OS's will have a path to the Command Prompt in a Start menu or a Apps screen. A shortcut is the cmd Run command. On Windows you do this by WIN+r then enter cmd in the text box. Windows also has what is called the Power User Menu, though this might bring you to the PowerShell instead.
 
 1. What are some of the most commonly used commands?
-    * dir = show list of files and folders. del = delete files from a specific location or type of file
+    * dir = show list of files and folders. 
+    * del = delete files from a specific location or type of file
+    * Ver: displays operating system version on the screen
+    * Date: displays the current date on the screen
+    * Shutdown: shuts down your machine
+    * Tasklist: displays a list of currently running processes
+    * Taskkill: allows you to terminate a process or a running app
 1. What is Windows Power Shell?
     * According to Lifewire is "... an advanced command line interpreter available in recent Windows versions, supplements the command executing abilities available in Command Prompt. Windows PowerShell may eventually replace the Command Prompt in a future version of Windows."
 
