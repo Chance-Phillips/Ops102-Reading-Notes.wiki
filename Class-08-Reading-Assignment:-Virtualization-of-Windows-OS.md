@@ -13,4 +13,4 @@ Virtualization is a vital aspect for this course and for the cyber community as 
     * A disc emulator is required to mount an ISO file. There are plenty of easily sourced emulators available. After installing one, assign a drive letter for the ISO file. If you're using Windows 10 or later, the OS is capable of doing this itself. Just right-click and choose the mount option.
 
 ## Things I would like to know more about:
-    * Why are some OS's able to create and mount ISO's and
+    * Why are some OS's able to create and mount ISO's and others aren't? If the technology is already out there, what reasons would cause a developer to leave it out of their OS?
